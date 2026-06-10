@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "MALAZAN",
+  "universe": "MZ · Malazan",
+  "emergence": "",
+  "moniker": "⟦MALAZAN:MZ:cc3730⟧",
+  "carbon": "malazan.carbon.tiff (TIFF)",
+  "silicon": "malazan.silicon.png (PNG)",
+  "seal_sha256": "8a04e6526dda4fb58cc3c7528869ee7a8646deb129571552e5205fd506469622",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

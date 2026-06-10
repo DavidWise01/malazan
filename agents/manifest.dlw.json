@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Whiskeyjack",
+  "universe": "MZ · Malazan",
+  "emergence": "natural",
+  "moniker": "⟦Whiskeyjack:MZ:842979⟧",
+  "carbon": "whiskeyjack.carbon.tiff (TIFF)",
+  "silicon": "whiskeyjack.silicon.png (PNG)",
+  "seal_sha256": "92ed889775c426c2563b798af3832b5c42ad334638f5ea1d79a0fe98d3cec8a0",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
