@@ -4,6 +4,6 @@ slug  : malazan
 seal  : 8a04e6526dda4fb58cc3c7528869ee7a8646deb129571552e5205fd506469622
 prev  : 5898332d26cc02975aa8eb1a38ac4d237c1e0f12af9c6caeb2b39396542839e6
 link  : 47dfabb82616331f2432e213c104b1c0cc91318ba6ef24abef6d9cea8a7f4509
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
